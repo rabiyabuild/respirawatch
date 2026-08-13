@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biopharma-forecast"
+version = "0.1.0"
+description = "Hackathon starter for regional biopharma demand-risk forecasting."
+requires-python = ">=3.9"
+
+[project.optional-dependencies]
+demo = ["streamlit>=1.36,<2"]
+
+[project.scripts]
+biopharma-forecast = "biopharma_forecast.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

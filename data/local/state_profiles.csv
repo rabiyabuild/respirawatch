@@ -1,0 +1,51 @@
+state_code,state_name,region,size_scale,vulnerability_index,baseline_rx_index
+AL,Alabama,South,0.28,57.0,49.0
+AK,Alaska,West,0.05,46.0,34.0
+AZ,Arizona,West,0.45,52.0,51.0
+AR,Arkansas,South,0.17,58.0,46.0
+CA,California,West,1.0,45.0,78.0
+CO,Colorado,West,0.33,43.0,44.0
+CT,Connecticut,Northeast,0.22,54.0,43.0
+DE,Delaware,South,0.07,56.0,38.0
+FL,Florida,South,0.82,60.0,70.0
+GA,Georgia,South,0.58,50.0,58.0
+HI,Hawaii,West,0.1,44.0,32.0
+ID,Idaho,West,0.1,47.0,34.0
+IL,Illinois,Midwest,0.68,49.0,61.0
+IN,Indiana,Midwest,0.39,54.0,50.0
+IA,Iowa,Midwest,0.18,52.0,40.0
+KS,Kansas,Midwest,0.16,50.0,38.0
+KY,Kentucky,South,0.28,61.0,48.0
+LA,Louisiana,South,0.28,56.0,49.0
+ME,Maine,Northeast,0.08,68.0,36.0
+MD,Maryland,South,0.32,47.0,47.0
+MA,Massachusetts,Northeast,0.4,52.0,48.0
+MI,Michigan,Midwest,0.56,55.0,55.0
+MN,Minnesota,Midwest,0.3,49.0,42.0
+MS,Mississippi,South,0.17,59.0,43.0
+MO,Missouri,Midwest,0.36,55.0,47.0
+MT,Montana,West,0.07,51.0,31.0
+NE,Nebraska,Midwest,0.11,48.0,35.0
+NV,Nevada,West,0.18,47.0,39.0
+NH,New Hampshire,Northeast,0.08,63.0,34.0
+NJ,New Jersey,Northeast,0.5,51.0,57.0
+NM,New Mexico,West,0.12,52.0,35.0
+NY,New York,Northeast,0.78,50.0,66.0
+NC,North Carolina,South,0.58,54.0,58.0
+ND,North Dakota,Midwest,0.05,46.0,30.0
+OH,Ohio,Midwest,0.6,57.0,58.0
+OK,Oklahoma,South,0.24,54.0,43.0
+OR,Oregon,West,0.26,51.0,40.0
+PA,Pennsylvania,Northeast,0.7,58.0,60.0
+RI,Rhode Island,Northeast,0.07,55.0,34.0
+SC,South Carolina,South,0.3,56.0,47.0
+SD,South Dakota,Midwest,0.05,47.0,30.0
+TN,Tennessee,South,0.4,55.0,51.0
+TX,Texas,South,0.95,46.0,76.0
+UT,Utah,West,0.22,41.0,37.0
+VT,Vermont,Northeast,0.04,66.0,30.0
+VA,Virginia,South,0.5,50.0,51.0
+WA,Washington,West,0.46,48.0,45.0
+WV,West Virginia,South,0.1,69.0,39.0
+WI,Wisconsin,Midwest,0.34,53.0,44.0
+WY,Wyoming,West,0.03,45.0,27.0

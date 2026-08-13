@@ -1,0 +1,18 @@
+{
+  "dataset_id": "rgnm-fkqb",
+  "generated_at_utc": "2026-08-13T21:48:53.333927+00:00",
+  "imputed_state_weeks": 138,
+  "latest_week": "2026-08-01",
+  "lookback_weeks": 18,
+  "notes": "respiratory_activity_index and respiratory_trend_index are CDC-backed. Weather and air-quality fields remain scaffolded and intentionally damped until additional sources are wired.",
+  "observation_rows": 7686,
+  "pathogens": [
+    "RSV",
+    "SARS-CoV-2"
+  ],
+  "populated_state_weeks": 762,
+  "source_mode": "cdc_nrevss_blend",
+  "source_name": "CDC NREVSS respiratory virus positivity",
+  "source_url": "https://data.cdc.gov/api/views/rgnm-fkqb/rows.csv?accessType=DOWNLOAD",
+  "state_count": 50
+}
